@@ -1,0 +1,1 @@
+Patterns · [README](https://github.com/fabriziosalmi/patterns#readme) · [Documentation](https://fabriziosalmi.github.io/patterns/) · [Releases](https://github.com/fabriziosalmi/patterns/releases) · [Report a bug](https://github.com/fabriziosalmi/patterns/issues/new)
