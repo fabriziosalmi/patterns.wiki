@@ -22,7 +22,7 @@ The consequence worth knowing: **a bad rule reaches every backend at once**, bec
 
 ## Which CRS version you are actually getting
 
-This is worth checking rather than assuming, because two different mechanisms produce two different answers.
+This is worth checking rather than assuming, because two different mechanisms produce two different answers. Tracked as [#43](https://github.com/fabriziosalmi/patterns/issues/43).
 
 `owasp2json.py` selects the upstream tag with `--ref`, which is a **prefix**, not an exact tag. `fetch_latest_tag()` lists the CRS tags, keeps those whose ref starts with the prefix, sorts them **as strings** in reverse, and takes the first. The default prefix is `v4.0`, and the tags matching it upstream are:
 
@@ -86,4 +86,4 @@ Three practical implications:
 
 - **The archives are rebuilt daily under the same `latest` tag.** The tag you downloaded last month is not the tag you download today. Record the SHA-256 from the release body of the build you deployed.
 - **A local patch to a generated file under `waf_patterns/` is overwritten** by the next build. Fixes belong in the converter that produced it.
-- **The daily job commits only when the output changed.** A long run of unchanged files means the pipeline is resolving to the same upstream ref, not that upstream has stopped moving.
+- **The daily job commits only when the output changed.** A long run of unchanged files means the pipeline is resolving to the same upstream ref, not that upstream has stopped moving. No file under `waf_patterns/` has changed since 2025-02-28, which is the symptom described in [#43](https://github.com/fabriziosalmi/patterns/issues/43). The archives still change checksum daily because zip embeds timestamps.
