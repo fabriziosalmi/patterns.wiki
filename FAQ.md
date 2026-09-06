@@ -14,7 +14,7 @@ No. The bad-bot list targets SEO crawlers, AI training bots and known scanners, 
 
 ### How often are the rules updated?
 
-Daily. A scheduled workflow re-fetches the upstream Core Rule Set, regenerates every backend and publishes a fresh release. Pin a specific release if you need a stable deployment.
+Daily at 00:00 UTC. The workflow re-fetches the upstream Core Rule Set, regenerates every backend and republishes the release. There is only one tag, `latest`, and it moves, so record the SHA-256 of the archive you deployed if you need a reproducible deployment.
 
 ### Do I need to build anything?
 
@@ -30,4 +30,8 @@ That directory holds generated output and is rebuilt by the daily workflow. Chan
 
 ### Something does not parse. Is it me?
 
-Possibly not. Check the [open issues](https://github.com/fabriziosalmi/patterns/issues) first: at the time of writing there are three known Nginx parsing bugs, listed in [Troubleshooting Nginx](Troubleshooting-Nginx). If yours is not among them, open a new issue with the full `nginx -t` or `haproxy -c` output and the release you are running.
+Possibly not. Check the [open issues](https://github.com/fabriziosalmi/patterns/issues) first: the known Nginx parsing bugs are listed in [Troubleshooting Nginx](Troubleshooting-Nginx), and that list is kept against the tracker. If yours is not among them, open a new issue with the full `nginx -t` or `haproxy -c` output and the release you are running.
+
+### Which Core Rule Set version am I running?
+
+Not necessarily the one named in the release notes. The notes query the CRS latest release separately from the code that fetches the rules, and the fetcher resolves a tag *prefix* rather than an exact tag. [How it works](How-It-Works) explains how to check, and how to build against a version you choose with `--ref`.

@@ -17,4 +17,5 @@
 - [README](https://github.com/fabriziosalmi/patterns#readme)
 - [Releases](https://github.com/fabriziosalmi/patterns/releases)
 - [Issues](https://github.com/fabriziosalmi/patterns/issues)
+- [Discussions](https://github.com/fabriziosalmi/patterns/discussions)
 - [Documentation](https://fabriziosalmi.github.io/patterns/)

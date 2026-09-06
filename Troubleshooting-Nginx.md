@@ -38,7 +38,7 @@ The occurrence in `xss.conf` was fixed ([#7](https://github.com/fabriziosalmi/pa
 
 ## Known open bugs
 
-Three Nginx problems are open at the time of writing. If you hit one of these, you are not doing it wrong:
+These are open in the tracker. If you hit one of them, you are not doing it wrong. The [live list](https://github.com/fabriziosalmi/patterns/issues?q=is%3Aissue+is%3Aopen) is the authority if this table has fallen behind:
 
 | Issue | Symptom |
 | --- | --- |

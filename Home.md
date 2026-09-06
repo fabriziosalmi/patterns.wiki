@@ -19,6 +19,10 @@ The install and integration guides live on the docs site, not in this wiki, so t
 - **[How it works](How-It-Works)**: the pipeline from upstream CRS to the published archives, the environment variables each converter reads, and what the daily workflow does
 - **[FAQ](FAQ)**: Caddy, search engines, refresh cadence, and which files you are actually supposed to include
 
+## Asking and reporting
+
+Deployment questions go to [Q&A](https://github.com/fabriziosalmi/patterns/discussions/41), which covers the same ground as the [FAQ](FAQ) in shorter form. The release model, and why pinning matters, is explained in [this announcement](https://github.com/fabriziosalmi/patterns/discussions/42).
+
 ## Reporting a problem
 
 Configuration errors are worth an [issue](https://github.com/fabriziosalmi/patterns/issues) with the exact `nginx -t` or `haproxy -c` output and the version you run. Several pages here exist because somebody did precisely that.
